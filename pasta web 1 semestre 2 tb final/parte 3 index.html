@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Área de Cadastro - Auto-Escola Lasalle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navegação -->
+    <nav class="barra-navegacao">
+        <div class="container-navegacao">
+            <a href="index.html" class="logo-navegacao">🚗 Auto-Escola Lasalle</a>
+            <ul class="menu-navegacao">
+                
+                <li><a href="parte 1 index.html" class="link-navegacao">Por que se matricular</a></li>
+                <li><a href="parte 2 index.html" class="link-navegacao">Quadro de horários</a></li>
+                <li><a href="parte 3 index.html" class="link-navegacao">Área de cadastro</a></li>
+                <li><a href="parte 4 index.html" class="link-navegacao">Horários para marcar</a></li>
+            </ul>
+        </div>
+    </nav>>
+
+    <!-- Page Content -->
+    <div class="conteudo-pagina">
+        <div class="container" style="max-width: 800px;">
+            <div style="text-align: center; margin-bottom: 3rem;">
+                <div style="font-size: 4rem; margin-bottom: 1rem;">👤</div>
+                <h1 style="color: #1e3a8a; font-size: 2.5rem; margin-bottom: 1rem;">Área de Cadastro</h1>
+                <p style="font-size: 1.2rem; color: #4b5563;">Preencha o formulário e comece sua jornada</p>
+            </div>
+
+            <!-- Formulário de Cadastro -->
+            <div class="cartao-horario">
+                <div style="background: linear-gradient(to right, #2563eb, #1e40af); color: white; padding: 1.5rem; border-radius: 1rem 1rem 0 0; margin: -2rem -2rem 2rem -2rem;">
+                    <h2 style="font-size: 1.8rem;">Informações Pessoais</h2>
+                </div>
+
+                <form id="registrationForm">
+                    <div class="linha-formulario">
+                        <div class="grupo-formulario">
+                            <label class="rotulo-formulario" for="name">Nome completo *</label>
+                            <input type="text" id="name" class="entrada-formulario" placeholder="Digite seu nome completo" required>
+                        </div>
+
+                        <div class="grupo-formulario">
+                            <label class="rotulo-formulario" for="cpf">CPF *</label>
+                            <input type="text" id="cpf" class="entrada-formulario" placeholder="000.000.000-00" required>
+                        </div>
+                    </div>
+
+                    <div class="grupo-formulario">
+                        <label class="rotulo-formulario" for="address">Endereço</label>
+                        <input type="text" id="address" class="entrada-formulario" placeholder="Digite seu endereço completo">
+                    </div>
+
+                    <div class="linha-formulario">
+                        <div class="grupo-formulario">
+                            <label class="rotulo-formulario" for="phone">Número de telefone *</label>
+                            <input type="tel" id="phone" class="entrada-formulario" placeholder="(21) 00000-0000" required>
+                        </div>
+
+                        <div class="grupo-formulario">
+                            <label class="rotulo-formulario" for="email">Email *</label>
+                            <input type="email" id="email" class="entrada-formulario" placeholder="seu@email.com" required>
+                        </div>
+                    </div>
+
+                    <div class="grupo-formulario">
+                        <label class="rotulo-formulario">Unidade</label>
+                        <div class="grupo-radio">
+                            <div class="item-radio">
+                                <input type="radio" id="santa-rosa" name="unit" value="santa-rosa" checked>
+                                <label for="santa-rosa">Santa Rosa</label>
+                            </div>
+                            <div class="item-radio">
+                                <input type="radio" id="shopping" name="unit" value="shopping">
+                                <label for="shopping">Shopping Niterói Piazza</label>
+                            </div>
+                           
+                        </div>
+                    </div>
+
+                    <div class="grupo-formulario">
+                        <label class="rotulo-formulario">Forma de pagamento</label>
+                        <div class="grupo-radio">
+                            <div class="item-radio">
+                                <input type="radio" id="debit" name="payment" value="debit" checked>
+                                <label for="debit">Débito</label>
+                            </div>
+                            <div class="item-radio">
+                                <input type="radio" id="credit" name="payment" value="credit">
+                                <label for="credit">Crédito</label>
+                            </div>
+                            <div class="item-radio">
+                                <input type="radio" id="pix" name="payment" value="pix">
+                                <label for="pix">Pix</label>
+                            </div>
+                            <div class="item-radio">
+                                <input type="radio" id="cash" name="payment" value="cash">
+                                <label for="cash">Dinheiro</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="grupo-formulario">
+                        <label class="rotulo-formulario">Sexo</label>
+                        <div class="grupo-radio">
+                            <div class="item-radio">
+                                <input type="radio" id="female" name="gender" value="female" checked>
+                                <label for="female">Feminino</label>
+                            </div>
+                            <div class="item-radio">
+                                <input type="radio" id="male" name="gender" value="male">
+                                <label for="male">Masculino</label>
+                            </div>
+                            <div class="item-radio">
+                                <input type="radio" id="other" name="gender" value="other">
+                                <label for="other">Outros</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="grupo-formulario">
+                        <label class="rotulo-formulario">Categoria que deseja *</label>
+                        <div class="grupo-checkbox">
+                            <div class="item-checkbox">
+                                <input type="checkbox" id="cat-a" name="category" value="A">
+                                <label for="cat-a">Categoria A</label>
+                            </div>
+                            <div class="item-checkbox">
+                                <input type="checkbox" id="cat-b" name="category" value="B">
+                                <label for="cat-b">Categoria B</label>
+                            </div>
+                            <div class="item-checkbox">
+                                <input type="checkbox" id="cat-ab" name="category" value="AB">
+                                <label for="cat-ab">Categoria AB</label>
+                            </div>
+                            <div class="item-checkbox">
+                                <input type="checkbox" id="cat-d" name="category" value="D">
+                                <label for="cat-d">Categoria D</label>
+                            </div>
+                            <div class="item-checkbox">
+                                <input type="checkbox" id="cat-e" name="category" value="E">
+                                <label for="cat-e">Categoria E</label>
+                            </div>
+                            <div class="item-checkbox">
+                                <input type="checkbox" id="addition" name="category" value="addition">
+                                <label for="addition">Adição de categoria</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="grupo-formulario">
+                        <div class="item-checkbox">
+                            <input type="checkbox" id="recycling" name="recycling" value="yes">
+                            <label for="recycling">Curso de reciclagem</label>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="botao botao-primario botao-grande" style="width: 100%; margin-top: 1rem;">
+                        Enviar cadastro →
+                    </button>
+                </form>
+            </div>
+
+            <!-- Formulário de Feedback -->
+            <div class="cartao-horario" style="margin-top: 2rem; border-color: #bfdbfe;">
+                <div style="background: linear-gradient(to right, #2563eb, #1e40af); color: white; padding: 1.5rem; border-radius: 1rem 1rem 0 0; margin: -2rem -2rem 2rem -2rem;">
+                    <h2 style="font-size: 1.8rem;">Área de Feedback</h2>
+                </div>
+
+                <form id="feedbackForm">
+                    <div class="grupo-formulario">
+                        <label class="rotulo-formulario" for="feedback">Deixe seu comentário ou sugestão</label>
+                        <textarea id="feedback" class="area-texto-formulario" placeholder="Compartilhe aqui seu Feedback"></textarea>
+                    </div>
+
+                    <button type="submit" class="botao botao-primario" style="width: 100%; background: linear-gradient(to right, #2563eb, #1e40af);">
+                        Enviar seu feedback
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="rodape">
+        <div class="container">
+            <div class="conteudo-rodape">
+                <h3>Meios de contato:</h3>
+                <div class="icones-sociais">
+                    <a href="tel:+5521000000000" class="icone-social icone-telefone" title="Telefone">📞</a>
+                    <a href="mailto:contato@autoescolalasalle.com.br" class="icone-social icone-email" title="Email">✉️</a>
+                    <a href="https://instagram.com" target="_blank" class="icone-social icone-instagram" title="Instagram">📷</a>
+                    <a href="https://wa.me/5521000000000" target="_blank" class="icone-social icone-whatsapp" title="WhatsApp">💬</a>
+                </div>
+                <p class="copyright-rodape">Copyright © 2025 Auto-escola Lasalle - Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
